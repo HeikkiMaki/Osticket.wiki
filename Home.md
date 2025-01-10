@@ -25,4 +25,14 @@ Nykyaikaiset kättöjärjestelmät kannttaa määritellä 2. sukupolven virtuaal
 
 ![image](https://github.com/user-attachments/assets/9bb7c399-a702-4ea6-9338-d401f50d9acc)
 
-Määritellään tarvittava keskusmuistin minimimäärä ja mahdollistetaan dynaaminen muistin kasvatus. Tarkista aina asennettavan järjestelmän dokumentaatiosta minivaatimukset tai suositukset. 
+Määritellään tarvittava keskusmuistin minimimäärä ja mahdollistetaan dynaaminen muistin kasvatus. Tarkista aina asennettavan järjestelmän dokumentaatiosta minivaatimukset tai suositukset.
+
+![mmc_F5Kmw0ckCR](https://github.com/user-attachments/assets/903ba4ba-e087-4cfc-a370-dd6257527779)
+
+Valitaan tarkoitukseen soveltuva virtuualikytkin. `Bridged`-verkko mahdollistaa virtuaalikoneen kytkemisen suoraan todelliseen lähiverkkoon. Virtuaalikoneelle on silloin annettava oikeat IP-asetukset. `NatSwitch` mahdollistaa sen, että virtuaalikoneelle on jokin muu kuin oikean verkon IP-osoite. Kun liikennöi Internettiin, sen IP-osoiteteen tilalle annetaa oikean koneen IP-osoite. `Default Switch`-asetuksesta voi kokeilla, mikäli `NatSwitch`-asetuksella ei saa yhteyttä Internettiin. 
+
+![image](https://github.com/user-attachments/assets/952dc654-779c-4a08-9147-8c68c7c25739)
+
+Virtuaalikoneelle määritellään kiintolevy, joka voidaan luodan samalla kuin virtuaalikone (1) tai virtuaalikone voi käyttää aiemmin luotua levyä (2) tai se voidaan luoda myöhemmin (3). 
+
+> :warning: Oletuksena kiintolevyn koko on 127 GB, levyn koko OSTicketille voi olla esim 20GB.
