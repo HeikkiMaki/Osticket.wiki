@@ -36,3 +36,14 @@ Valitaan tarkoitukseen soveltuva virtuualikytkin. `Bridged`-verkko mahdollistaa 
 Virtuaalikoneelle määritellään kiintolevy, joka voidaan luodan samalla kuin virtuaalikone (1) tai virtuaalikone voi käyttää aiemmin luotua levyä (2) tai se voidaan luoda myöhemmin (3). 
 
 > :warning: Oletuksena kiintolevyn koko on 127 GB, levyn koko OSTicketille voi olla esim 20GB.
+
+![image](https://github.com/user-attachments/assets/2f1b7290-7cac-4a38-87a0-77d3a34f1403)
+
+Lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmä asennusmedia löytyy. Usein on järkevää valita myöhemmin tapahtuma asennus (1). Asennuksen voi tehdä myös oikealta CD-asemalta tai ISO tiedostosta (2), levykkeeltä (3) tai verkon asennuspalvelimelta (4). 
+
+```Name: helpdesktesti
+Generation: Generation 2
+Memory: 4096 MB
+Network: Default Switch
+Hard Disk: D:\Hyper-V\helpdesktesti\helpdesktesti\Virtual Hard Disks\helpdesktesti.vhdx (VHDX, dynamically expanding)
+Operating System: Will be installed from M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso```
