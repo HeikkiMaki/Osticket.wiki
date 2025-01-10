@@ -46,4 +46,4 @@ Generation: Generation 2
 Memory: 4096 MB
 Network: Default Switch
 Hard Disk: D:\Hyper-V\helpdesktesti\helpdesktesti\Virtual Hard Disks\helpdesktesti.vhdx (VHDX, dynamically expanding)
-Operating System: Will be installed from M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso```
+Operating System: Will be installed from M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso
