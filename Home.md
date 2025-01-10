@@ -22,3 +22,7 @@ Nimetään virtuaalikone (1) valitaan tallennus hakemisto (2)(3) ja painetaan ne
 ![mmc_F5Kmw0ckCR](https://github.com/user-attachments/assets/dc6e6737-9f34-4d51-bc51-8dea6fe883d0)
 
 Nykyaikaiset kättöjärjestelmät kannttaa määritellä 2. sukupolven virtuaalikoneiksi (Generation 2)
+
+![image](https://github.com/user-attachments/assets/9bb7c399-a702-4ea6-9338-d401f50d9acc)
+
+Määritellään tarvittava keskusmuistin minimimäärä ja mahdollistetaan dynaaminen muistin kasvatus. Tarkista aina asennettavan järjestelmän dokumentaatiosta minivaatimukset tai suositukset. 
